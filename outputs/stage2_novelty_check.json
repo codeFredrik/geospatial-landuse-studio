@@ -1,0 +1,56 @@
+{
+  "seed": 8312,
+  "train_corpus_size": 2913,
+  "mean_max_similarity": 0.8365,
+  "results": [
+    {
+      "generated_sentence": "Satellite imagery of agricultural cropland shows that deforestation of forests has been increasing in many countries in recent years.",
+      "max_cosine_similarity": 0.8992,
+      "word_jaccard": 0.1163,
+      "closest_train_index": 2255,
+      "closest_train_sentence": "Since 1990, it is estimated that some 420 million hectares of forest have been lost through conversion to other land uses, although the rate of deforestation has decreased over the past three decades."
+    },
+    {
+      "generated_sentence": "Dense coniferous forest canopies exhibit high density of trees, and coniferous forests exhibit low density of trees.",
+      "max_cosine_similarity": 0.8736,
+      "word_jaccard": 0.16,
+      "closest_train_index": 1756,
+      "closest_train_sentence": "Another distinction is whether the forests are composed predominantly of broadleaf trees, coniferous (needle-leaved) trees, or mixed."
+    },
+    {
+      "generated_sentence": "Multi-lane asphalt highways intersect the motorway at a speed of 30 km/h (37 mph), making it one of the most widely used motorways in Europe.",
+      "max_cosine_similarity": 0.878,
+      "word_jaccard": 0.2188,
+      "closest_train_index": 2694,
+      "closest_train_sentence": "Motorways are dual carriageways with a speed limit of 130 km/h (81 mph)."
+    },
+    {
+      "generated_sentence": "Industrial warehouse complexes are characterized by their wide variety of industrial facilities and their varied industrial amenities.",
+      "max_cosine_similarity": 0.7854,
+      "word_jaccard": 0.1111,
+      "closest_train_index": 961,
+      "closest_train_sentence": "Heavy industrial facilities display exposed pipework, settling ponds, and rectilinear concrete pads along a logistics corridor."
+    },
+    {
+      "generated_sentence": "Suburban residential neighborhoods display a wide variety of amenities.",
+      "max_cosine_similarity": 0.7997,
+      "word_jaccard": 0.0455,
+      "closest_train_index": 924,
+      "closest_train_sentence": "High-density urban residential blocks feature courtyard apartment buildings arranged around shaded interior alleys."
+    },
+    {
+      "generated_sentence": "Meandering river channels wind across rivers as they reach the equator.",
+      "max_cosine_similarity": 0.8035,
+      "word_jaccard": 0.0909,
+      "closest_train_index": 382,
+      "closest_train_sentence": "Rivers may run through low, flat regions on their way to the sea."
+    },
+    {
+      "generated_sentence": "Remote sensing spectral bands distinguish irrigated crops from those irrigated by non-agricultural crops.",
+      "max_cosine_similarity": 0.8161,
+      "word_jaccard": 0.0385,
+      "closest_train_index": 1997,
+      "closest_train_sentence": "Land incapable of being cultivated for the production of crops can sometimes be converted to arable land."
+    }
+  ]
+}

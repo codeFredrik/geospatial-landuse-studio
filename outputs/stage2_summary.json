@@ -1,0 +1,100 @@
+{
+  "student_name": "Fredrik Roshan B",
+  "register_no": "2548312",
+  "seed": 8312,
+  "top_k": 10,
+  "lr": 5e-05,
+  "decoding_metrics": {
+    "greedy": {
+      "num_generations": 5,
+      "total_words": 138,
+      "total_bigrams": 133,
+      "unique_bigrams": 100,
+      "distinct_2": 0.7519,
+      "total_trigrams": 128,
+      "unique_trigrams": 107,
+      "repetition_rate": 0.1641
+    },
+    "custom_T0.5_k10": {
+      "num_generations": 5,
+      "total_words": 146,
+      "total_bigrams": 141,
+      "unique_bigrams": 120,
+      "distinct_2": 0.8511,
+      "total_trigrams": 136,
+      "unique_trigrams": 132,
+      "repetition_rate": 0.0294
+    },
+    "custom_T1.0_k10": {
+      "num_generations": 5,
+      "total_words": 145,
+      "total_bigrams": 140,
+      "unique_bigrams": 132,
+      "distinct_2": 0.9429,
+      "total_trigrams": 135,
+      "unique_trigrams": 134,
+      "repetition_rate": 0.0074
+    },
+    "custom_T1.5_k10": {
+      "num_generations": 5,
+      "total_words": 148,
+      "total_bigrams": 143,
+      "unique_bigrams": 137,
+      "distinct_2": 0.958,
+      "total_trigrams": 138,
+      "unique_trigrams": 137,
+      "repetition_rate": 0.0072
+    },
+    "hf_nucleus_p0.9": {
+      "num_generations": 5,
+      "total_words": 120,
+      "total_bigrams": 115,
+      "unique_bigrams": 114,
+      "distinct_2": 0.9913,
+      "total_trigrams": 110,
+      "unique_trigrams": 110,
+      "repetition_rate": 0.0
+    }
+  },
+  "finetuning": {
+    "eval_loss_before": 3.8528,
+    "perplexity_before": 47.1236,
+    "eval_loss_after": 3.4906,
+    "perplexity_after": 32.8056,
+    "side_by_side_comparisons": [
+      {
+        "prompt": "Satellite imagery of agricultural cropland shows",
+        "base_gpt2": "Satellite imagery of agricultural cropland shows that, at least in the eastern parts of the region, the crop is not being affected.\n\nThe data also shows that crops in this region are growing more quickly than",
+        "finetuned_gpt2": "Satellite imagery of agricultural cropland shows that the annual average rainfall in Brazil is only about 1.5 inches (3.7 cm) per year, which is less than half of the average annual rainfall in the"
+      },
+      {
+        "prompt": "Dense coniferous forest canopies exhibit",
+        "base_gpt2": "Dense coniferous forest canopies exhibit the same characteristic as the dense coniferous forests in the same geographic area, but they differ in their distribution and distribution of vegetation. In the dense forest, vegetation is distributed",
+        "finetuned_gpt2": "Dense coniferous forest canopies exhibit the characteristics of a tropical rainforest, with a high percentage of forest loss and a high rate of deforestation. These coniferous forests are characterized by a dense canopy, low"
+      },
+      {
+        "prompt": "Multi-lane asphalt highways intersect",
+        "base_gpt2": "Multi-lane asphalt highways intersect with the city of San Francisco and San Francisco International Airport.\n\nThe city of San Francisco has a number of major roadways that connect to other major cities, including Interstate",
+        "finetuned_gpt2": "Multi-lane asphalt highways intersect with dual-use expressways and expressways. A dual-use highway (for example, a dual-use freeway in the U.S. and Canada) does not"
+      },
+      {
+        "prompt": "Industrial warehouse complexes are characterized by",
+        "base_gpt2": "Industrial warehouse complexes are characterized by their high concentrations of industrial chemicals and high levels of ammonia and nitric oxide, two of the most hazardous chemicals found in our waterways, especially those in lakes that have been contaminated",
+        "finetuned_gpt2": "Industrial warehouse complexes are characterized by their high industrial density, high level of industrialization, and strong industrial relations and practices. These industrial structures are also highly controlled and controlled by the state. Industrial relations are typically"
+      },
+      {
+        "prompt": "Suburban residential neighborhoods display",
+        "base_gpt2": "Suburban residential neighborhoods display similar patterns of low-income housing, with low-income residential buildings and residential subdivisions located in low-density, predominantly white areas. The percentage of households with a college",
+        "finetuned_gpt2": "Suburban residential neighborhoods display an urban sprawl with a mixed-use urban area and residential areas.\n\nA residential neighborhood is a neighborhood with a median household income of $50,000 or less"
+      }
+    ]
+  },
+  "bert_analysis": {
+    "mean_cosine_real_real": 0.6271,
+    "mean_cosine_real_base_gpt2": 0.6179,
+    "mean_cosine_real_ft_gpt2": 0.6099,
+    "ondomain_test_accuracy": 0.9833,
+    "ondomain_train_size": 480,
+    "ondomain_test_size": 120
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "seed": 8312,
+  "top_k": 10,
+  "max_new_tokens": 35,
+  "prompts": [
+    "Satellite imagery of agricultural cropland shows",
+    "Dense coniferous forest canopies exhibit",
+    "Multi-lane asphalt highways intersect",
+    "Industrial warehouse complexes are characterized by",
+    "Suburban residential neighborhoods display"
+  ],
+  "strategies": {
+    "greedy": {
+      "config": {
+        "mode": "hf_greedy"
+      },
+      "metrics": {
+        "num_generations": 5,
+        "total_words": 138,
+        "total_bigrams": 133,
+        "unique_bigrams": 100,
+        "distinct_2": 0.7519,
+        "total_trigrams": 128,
+        "unique_trigrams": 107,
+        "repetition_rate": 0.1641
+      },
+      "generations": [
+        {
+          "prompt": "Satellite imagery of agricultural cropland shows",
+          "full_text": "Satellite imagery of agricultural cropland shows that the area of the country where the crop is grown is about the same as that of the country where the crop is grown.\n\nThe data also shows that the area",
+          "completion": "that the area of the country where the crop is grown is about the same as that of the country where the crop is grown.\n\nThe data also shows that the area"
+        },
+        {
+          "prompt": "Dense coniferous forest canopies exhibit",
+          "full_text": "Dense coniferous forest canopies exhibit a wide range of species, including the most common species of the genus C. elegans, the most common species of the genus C. elegans, and the most common",
+          "completion": "a wide range of species, including the most common species of the genus C. elegans, the most common species of the genus C. elegans, and the most common"
+        },
+        {
+          "prompt": "Multi-lane asphalt highways intersect",
+          "full_text": "Multi-lane asphalt highways intersecting the city's two major arterials.\n\nThe city's two major arterials are the downtown and the northbound lanes of the I-35 corridor.",
+          "completion": "ing the city's two major arterials.\n\nThe city's two major arterials are the downtown and the northbound lanes of the I-35 corridor."
+        },
+        {
+          "prompt": "Industrial warehouse complexes are characterized by",
+          "full_text": "Industrial warehouse complexes are characterized by a high concentration of industrial waste, including industrial waste products, industrial waste products, and industrial waste products. The industrial waste products are often contaminated with toxic chemicals, including lead,",
+          "completion": "a high concentration of industrial waste, including industrial waste products, industrial waste products, and industrial waste products. The industrial waste products are often contaminated with toxic chemicals, including lead,"
+        },
+        {
+          "prompt": "Suburban residential neighborhoods display",
+          "full_text": "Suburban residential neighborhoods display a higher percentage of black residents than white residents.\n\nThe median household income for a black household in the U.S. is $44,000, up from $",
+          "completion": "a higher percentage of black residents than white residents.\n\nThe median household income for a black household in the U.S. is $44,000, up from $"
+        }
+      ]
+    },
+    "custom_T0.5_k10": {
+      "config": {
+        "mode": "custom",
+        "temperature": 0.5,
+        "top_k": 10
+      },
+      "metrics": {
+        "num_generations": 5,
+        "total_words": 146,
+        "total_bigrams": 141,
+        "unique_bigrams": 120,
+        "distinct_2": 0.8511,
+        "total_trigrams": 136,
+        "unique_trigrams": 132,
+        "repetition_rate": 0.0294
+      },
+      "generations": [
+        {
+          "prompt": "Satellite imagery of agricultural cropland shows",
+          "full_text": "Satellite imagery of agricultural cropland shows that the land mass was about 5.3 billion square miles (6.7 billion square kilometers) in the past century.\n\nThe number of people living in the area",
+          "completion": "that the land mass was about 5.3 billion square miles (6.7 billion square kilometers) in the past century.\n\nThe number of people living in the area"
+        },
+        {
+          "prompt": "Dense coniferous forest canopies exhibit",
+          "full_text": "Dense coniferous forest canopies exhibit a wide variety of vegetation types, including tropical and subtropical, and some of the most diverse in the world. The forest is characterized by a wide range of vegetation types",
+          "completion": "a wide variety of vegetation types, including tropical and subtropical, and some of the most diverse in the world. The forest is characterized by a wide range of vegetation types"
+        },
+        {
+          "prompt": "Multi-lane asphalt highways intersect",
+          "full_text": "Multi-lane asphalt highways intersecting the intersection of the westbound and eastbound lanes of the highway. This is the only roadway in the entire state that allows for the use of a combination of two lanes",
+          "completion": "ing the intersection of the westbound and eastbound lanes of the highway. This is the only roadway in the entire state that allows for the use of a combination of two lanes"
+        },
+        {
+          "prompt": "Industrial warehouse complexes are characterized by",
+          "full_text": "Industrial warehouse complexes are characterized by low-density urbanism, low-density industrial design, and low-density industrial production. The most common form of industrial development is the use of high-density residential and",
+          "completion": "low-density urbanism, low-density industrial design, and low-density industrial production. The most common form of industrial development is the use of high-density residential and"
+        },
+        {
+          "prompt": "Suburban residential neighborhoods display",
+          "full_text": "Suburban residential neighborhoods display some of the best views of the city.\n\nThe city's historic downtown is home to a thriving food scene and a variety of restaurants and bars. The city's oldest",
+          "completion": "some of the best views of the city.\n\nThe city's historic downtown is home to a thriving food scene and a variety of restaurants and bars. The city's oldest"
+        }
+      ]
+    },
+    "custom_T1.0_k10": {
+      "config": {
+        "mode": "custom",
+        "temperature": 1.0,
+        "top_k": 10
+      },
+      "metrics": {
+        "num_generations": 5,
+        "total_words": 145,
+        "total_bigrams": 140,
+        "unique_bigrams": 132,
+        "distinct_2": 0.9429,
+        "total_trigrams": 135,
+        "unique_trigrams": 134,
+        "repetition_rate": 0.0074
+      },
+      "generations": [
+        {
+          "prompt": "Satellite imagery of agricultural cropland shows",
+          "full_text": "Satellite imagery of agricultural cropland shows that, at least for now, agriculture appears to be in a much better position to compete with other industries in terms of food security.\n\n\n\"The agricultural sector is very",
+          "completion": "that, at least for now, agriculture appears to be in a much better position to compete with other industries in terms of food security.\n\n\n\"The agricultural sector is very"
+        },
+        {
+          "prompt": "Dense coniferous forest canopies exhibit",
+          "full_text": "Dense coniferous forest canopies exhibit a wide array of traits that can be considered a \"females-only\" trait. In particular, males tend to be larger in the canopy, more dense in the",
+          "completion": "a wide array of traits that can be considered a \"females-only\" trait. In particular, males tend to be larger in the canopy, more dense in the"
+        },
+        {
+          "prompt": "Multi-lane asphalt highways intersect",
+          "full_text": "Multi-lane asphalt highways intersect at a very low rate of speed for a few thousandths of a mile.\n\nA large number of roads and roads within a certain radius of a given radius are marked",
+          "completion": "at a very low rate of speed for a few thousandths of a mile.\n\nA large number of roads and roads within a certain radius of a given radius are marked"
+        },
+        {
+          "prompt": "Industrial warehouse complexes are characterized by",
+          "full_text": "Industrial warehouse complexes are characterized by an extremely small number of employees and, thus, a high turnover rate. It is estimated that the turnover rates vary between 1% and 10%. A high number of employees may",
+          "completion": "an extremely small number of employees and, thus, a high turnover rate. It is estimated that the turnover rates vary between 1% and 10%. A high number of employees may"
+        },
+        {
+          "prompt": "Suburban residential neighborhoods display",
+          "full_text": "Suburban residential neighborhoods display some of the best views of their neighborhoods.\n\nIn the summer of 2010, I visited a neighborhood named \"Haven\", where I found many residents who were looking for",
+          "completion": "some of the best views of their neighborhoods.\n\nIn the summer of 2010, I visited a neighborhood named \"Haven\", where I found many residents who were looking for"
+        }
+      ]
+    },
+    "custom_T1.5_k10": {
+      "config": {
+        "mode": "custom",
+        "temperature": 1.5,
+        "top_k": 10
+      },
+      "metrics": {
+        "num_generations": 5,
+        "total_words": 148,
+        "total_bigrams": 143,
+        "unique_bigrams": 137,
+        "distinct_2": 0.958,
+        "total_trigrams": 138,
+        "unique_trigrams": 137,
+        "repetition_rate": 0.0072
+      },
+      "generations": [
+        {
+          "prompt": "Satellite imagery of agricultural cropland shows",
+          "full_text": "Satellite imagery of agricultural cropland shows that, at least for now, agriculture appears to have remained a major contributor to the decline.\n\nThe data also suggests that agricultural prices will soon reach historic lows, according",
+          "completion": "that, at least for now, agriculture appears to have remained a major contributor to the decline.\n\nThe data also suggests that agricultural prices will soon reach historic lows, according"
+        },
+        {
+          "prompt": "Dense coniferous forest canopies exhibit",
+          "full_text": "Dense coniferous forest canopies exhibit a wide array of traits that can be compared with other conifers, such as the presence of low- and high-toxicity phenolic compounds (e.g.,",
+          "completion": "a wide array of traits that can be compared with other conifers, such as the presence of low- and high-toxicity phenolic compounds (e.g.,"
+        },
+        {
+          "prompt": "Multi-lane asphalt highways intersect",
+          "full_text": "Multi-lane asphalt highways intersect at a very low rate of 3 mph (2 kph) on a roadway and then are not used by pedestrians and motorists as a means of travel on a freeway at a",
+          "completion": "at a very low rate of 3 mph (2 kph) on a roadway and then are not used by pedestrians and motorists as a means of travel on a freeway at a"
+        },
+        {
+          "prompt": "Industrial warehouse complexes are characterized by",
+          "full_text": "Industrial warehouse complexes are characterized by an extremely small amount of production that can be handled by specialized machines. This production can be carried out only by the manufacturer. Manufacturers do not want to use large quantities of",
+          "completion": "an extremely small amount of production that can be handled by specialized machines. This production can be carried out only by the manufacturer. Manufacturers do not want to use large quantities of"
+        },
+        {
+          "prompt": "Suburban residential neighborhoods display",
+          "full_text": "Suburban residential neighborhoods display some of the best views of their neighborhoods.\n\nIn the summer of 2010 the city created a new neighborhood known as \"The Hill\". In that place the residents live in",
+          "completion": "some of the best views of their neighborhoods.\n\nIn the summer of 2010 the city created a new neighborhood known as \"The Hill\". In that place the residents live in"
+        }
+      ]
+    },
+    "hf_nucleus_p0.9": {
+      "config": {
+        "mode": "hf_nucleus",
+        "top_p": 0.9
+      },
+      "metrics": {
+        "num_generations": 5,
+        "total_words": 120,
+        "total_bigrams": 115,
+        "unique_bigrams": 114,
+        "distinct_2": 0.9913,
+        "total_trigrams": 110,
+        "unique_trigrams": 110,
+        "repetition_rate": 0.0
+      },
+      "generations": [
+        {
+          "prompt": "Satellite imagery of agricultural cropland shows",
+          "full_text": "Satellite imagery of agricultural cropland shows that, at least for now, agriculture appears to be consistent with natural habitats.\n\nHousing: Unemployed (pdf)\n\nUnemployed: 38%",
+          "completion": "that, at least for now, agriculture appears to be consistent with natural habitats.\n\nHousing: Unemployed (pdf)\n\nUnemployed: 38%"
+        },
+        {
+          "prompt": "Dense coniferous forest canopies exhibit",
+          "full_text": "Dense coniferous forest canopies exhibit a wide array of closely related rodent mites. This group consists of primarily smaller mite species (epithelopithecines) that often engage in nest attacks on",
+          "completion": "a wide array of closely related rodent mites. This group consists of primarily smaller mite species (epithelopithecines) that often engage in nest attacks on"
+        },
+        {
+          "prompt": "Multi-lane asphalt highways intersect",
+          "full_text": "Multi-lane asphalt highways intersect at a very low depth of 3 kilometers (2 mi). This lack of downforce ensures that roads become plowed safely, allows for safer driving, and works to help with",
+          "completion": "at a very low depth of 3 kilometers (2 mi). This lack of downforce ensures that roads become plowed safely, allows for safer driving, and works to help with"
+        },
+        {
+          "prompt": "Industrial warehouse complexes are characterized by",
+          "full_text": "Industrial warehouse complexes are characterized by an overwhelming feeling of dread. It could be overwhelming feeling, or a real serenity. The environment \u2013 and everything else that happens in a warehouse \u2013 will often be dominated",
+          "completion": "an overwhelming feeling of dread. It could be overwhelming feeling, or a real serenity. The environment \u2013 and everything else that happens in a warehouse \u2013 will often be dominated"
+        },
+        {
+          "prompt": "Suburban residential neighborhoods display",
+          "full_text": "Suburban residential neighborhoods display some sign of over-the-top shopping along Hala NUO. Photo by Jimmy Vlahos, Pool Photo\n\nEast Park-Madison Circle's decade-",
+          "completion": "some sign of over-the-top shopping along Hala NUO. Photo by Jimmy Vlahos, Pool Photo\n\nEast Park-Madison Circle's decade-"
+        }
+      ]
+    }
+  }
+}

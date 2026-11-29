@@ -1,0 +1,46 @@
+{
+  "student_name": "Fredrik Roshan B",
+  "register_no": "2548312",
+  "seed": 8312,
+  "top_k": 10,
+  "selected_classes": [
+    "AnnualCrop",
+    "Forest",
+    "Highway",
+    "Industrial",
+    "Residential",
+    "River"
+  ],
+  "image_prompts": [
+    {
+      "id": 1,
+      "eurosat_class": "AnnualCrop",
+      "seed_prefix": "Overhead Sentinel-2 satellite view of AnnualCrop agricultural fields showing",
+      "generated_prompt": "Overhead Sentinel-2 satellite view of AnnualCrop agricultural fields showing the effects of climate change on plant growth."
+    },
+    {
+      "id": 2,
+      "eurosat_class": "Forest",
+      "seed_prefix": "Nadir satellite imagery of dense Forest canopy and woodland cover revealing",
+      "generated_prompt": "Nadir satellite imagery of dense Forest canopy and woodland cover revealing an intricate network of interlocking forest canopy patterns, spanning from the subtropical and temperate forests to subtropical and subtropical savannas."
+    },
+    {
+      "id": 3,
+      "eurosat_class": "Highway",
+      "seed_prefix": "Top-down remote sensing image of a multi-lane Highway corridor intersecting",
+      "generated_prompt": "Top-down remote sensing image of a multi-lane Highway corridor intersecting a highway and intersecting a road is often used by emergency services."
+    },
+    {
+      "id": 4,
+      "eurosat_class": "Industrial",
+      "seed_prefix": "Aerial satellite tile of an Industrial warehouse and factory park featuring",
+      "generated_prompt": "Aerial satellite tile of an Industrial warehouse and factory park featuring an industrial park."
+    },
+    {
+      "id": 5,
+      "eurosat_class": "River",
+      "seed_prefix": "High-resolution Earth observation view of a winding River channel flowing through",
+      "generated_prompt": "High-resolution Earth observation view of a winding River channel flowing through the center of a channel is often used to determine its length."
+    }
+  ]
+}
