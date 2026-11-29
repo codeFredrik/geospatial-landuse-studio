@@ -1,0 +1,20 @@
+{
+  "input_prompt": "Overhead Sentinel-2 satellite view of AnnualCrop agricultural fields showing the effects of climate change on plant growth.",
+  "refined_prompt": "Overhead Sentinel-2 satellite view of AnnualCrop agricultural fields showing the effects of climate change on plant growth and soil quality.",
+  "bert_summary": "**BERT Prompt Faithfulness (Cosine Similarity):** `0.9906` | **On-Domain Classifier:** `Geospatial (On-Domain)` (`P(Geospatial) = 71.34%`)",
+  "top_predicted_class": "AnnualCrop",
+  "top_confidence": 0.9444,
+  "class_probabilities": {
+    "AnnualCrop": 0.9444,
+    "Forest": 0.0014,
+    "Highway": 0.0503,
+    "Industrial": 0.0001,
+    "Residential": 0.0003,
+    "River": 0.0035
+  },
+  "output_image_path": "C:\\Users\\Fredrik\\vscode_projects\\Notebooks\\GenAI\\ESE\\outputs\\stage5_gradio_smoke.png",
+  "output_image_size": [
+    512,
+    512
+  ]
+}
