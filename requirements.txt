@@ -1,0 +1,24 @@
+# Core DL & Generative AI
+torch
+torchvision
+transformers
+datasets
+tensorflow
+tf-keras
+diffusers
+accelerate
+gradio
+tensorboard
+
+# Data, NLP & Scientific
+scikit-learn
+nltk
+beautifulsoup4
+requests
+matplotlib
+seaborn
+pillow
+numpy
+python-dotenv
+ipykernel
+jupyter

@@ -1,0 +1,60 @@
+Rectilinear agricultural parcels of annual crops display alternating green and tan furrow patterns across the flat arable plain.
+Newly plowed annual crop fields form a patchwork of brown soil rectangles bordered by narrow rural dirt tracks.
+Irrigated winter wheat plots show uniform emerald canopy reflectance across geometric field boundaries from nadir satellite view.
+Harvested annual cropland reveals pale golden stubble strips intersecting darker fallow parcels along gentle terrain contours.
+Multi-parcel annual farming blocks exhibit contrasting seasonal crop maturity stages in crisp rectangular mosaics.
+Dense rows of young maize create fine striated textures inside terraced annual crop fields near a farmstead.
+Dry-season annual cropland appears as muted ochre and olive rectangles separated by thin vegetated hedgerows.
+Center-pivot and linear-ditch annual crop fields show subtle moisture gradients across tilled dark loam soil.
+Springtime annual crop plots display bright chlorophyll reflectance framed by drainage channels and unpaved access roads.
+Adjacent annual crop parcels vary from bare plowed earth to dense leafy green rows along surveyed property lines.
+Continuous deciduous and coniferous forest canopy forms a deep emerald textured carpet across undulating hills.
+Dense evergreen forest stands cast short shadows along ridgelines in top-down Sentinel-2 satellite imagery.
+Mixed temperate forest exhibits mottled dark green and olive crowns with no visible bare ground beneath the canopy.
+Riparian forest corridors wind alongside a shallow valley, showing darker pine clusters next to lighter broadleaf trees.
+Mature coniferous forest presents a coarse granular canopy texture across rugged upland topography.
+Thick woodland blocks are interrupted only by narrow firebreaks cutting straight paths through the dark green trees.
+High-density forest cover shows strong vegetative absorption and uniform dark green hues across rolling terrain.
+Boreal and montane forest slopes transition from dense timberline stands to scattered alpine clearings at higher elevations.
+Unbroken broadleaf forest canopy reveals subtle seasonal bronze and deep green variations across broad watersheds.
+Managed timber forest displays subtle rectangular stand boundaries where older dark pines border younger bright green regrowth.
+A multi-lane asphalt highway cuts a crisp gray ribbon diagonally across cultivated fields and sparse woodland.
+Dual-carriageway highway lanes separated by a narrow median strip curve smoothly around a grade-separated interchange.
+Elevated highway ramps and cloverleaf loops connect arterial roadways over pale concrete bridge decks.
+A straight expressway corridor exhibits bright lane markings and wide paved shoulders slicing through suburban outskirts.
+Parallel highway carriageways cross a valley floor on raised embankments flanked by drainage ditches and guardrails.
+High-contrast gray tarmac of an interstate highway contrasts sharply against surrounding dark green vegetation.
+Curving mountain highway segments hug steep topographic contours with retaining walls and widened emergency turnouts.
+Toll plaza aprons and multi-lane highway merges widen abruptly along a major freight corridor near an urban edge.
+A concrete-paved trunk highway intersects secondary rural roads at a diamond interchange with sweeping slip lanes.
+Heavy-duty asphalt highway lanes run parallel to a rail line through flat peri-urban terrain.
+Large rectangular industrial warehouses with bright white corrugated roofs cluster beside broad paved freight yards.
+An industrial manufacturing complex features cooling towers, cylindrical storage tanks, and wide impervious loading aprons.
+Rows of boxy factory halls and shipping container lots sit adjacent to rail sidings and arterial truck routes.
+High-reflectance metallic roofs of an industrial park stand out brightly against dark tarmac parking and maneuvering areas.
+Heavy industrial facilities display exposed pipework, settling ponds, and rectilinear concrete pads along a logistics corridor.
+Logistics distribution centers show dozens of docked trailer bays aligned along long pale rectangular roof structures.
+An industrial zone combines low-slung assembly plants, smokestacks, and open raw-material storage yards.
+Solar-topped industrial rooftops and gridded loading docks form high-contrast geometric blocks at the city periphery.
+A quarry-adjacent industrial plant features dusty gray processing yards, conveyor lines, and large rectangular sheds.
+Port-side industrial terminals exhibit dense rows of intermodal containers beside wide concrete quay aprons and cranes.
+Dense residential neighborhoods display tight grids of pitched terracotta and slate rooftops along narrow tree-lined streets.
+Suburban residential subdivisions curve along cul-de-sacs with small green lawns separating detached single-family homes.
+High-density urban residential blocks feature courtyard apartment buildings arranged around shaded interior alleys.
+Planned residential housing estates show repetitive roof orientations and uniform parcel spacing along paved local roads.
+Peri-urban residential sprawl blends clustered tiled roofs with small backyard gardens and neighborhood parks.
+Row-house residential terraces form parallel linear strips of slate roofs broken by regular cross-streets.
+Hillside residential streets wind along elevation contours with stepped building pads and small swimming pools.
+Mixed residential quarters combine mid-rise apartment roofs, parking courts, and narrow green median strips.
+Suburban residential tracts display bright driveways, manicured yards, and curving collector roads near community schools.
+Older dense residential districts exhibit tightly packed irregular rooftops with minimal open green space between blocks.
+A meandering river channel winds through alluvial floodplains in smooth S-shaped bends bordered by sandy point bars.
+Dark blue-green river water flows past braided gravel islands and vegetated riparian banks in overhead imagery.
+A wide slow-moving river carries turbid sediment plumes downstream toward a broad coastal estuary.
+Tree-lined riverbanks trace a sinuous dark ribbon through a patchwork of flat valley farmland and pastures.
+Tributary streams converge into a mainstem river channel marked by bright riffles and eroded outer cutbanks.
+A bridged river crossing spans calm reflective water flanked by concrete flood embankments and green levee slopes.
+Seasonal river oxbows and abandoned meander scars sit beside the active winding watercourse on the floodplain.
+Clear highland river waters reflect dark sky tones while cutting through rocky gorges and forested slopes.
+An industrial-adjacent river segment shows reinforced channel walls, barge moorings, and gentle wakes behind vessels.
+Broad river meanders widen into silty shoals and marshy backwaters across a low-gradient delta plain.

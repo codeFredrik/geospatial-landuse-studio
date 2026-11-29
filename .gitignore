@@ -1,0 +1,40 @@
+# Environment & secrets
+.env
+.env.*
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model checkpoints & large binary artifacts
+models/*
+!models/.gitkeep
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+*.h5
+*.keras
+*.zip
+*.tar.gz
+
+# TensorBoard / logs
+runs/
+outputs/tb_logs/
+*.tfevents*
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,172 @@
+{
+  "student_name": "Fredrik Roshan B",
+  "register_no": "2548312",
+  "seed": 8312,
+  "corpus_size": 3642,
+  "tokenizers": {
+    "gpt2_bpe": {
+      "model_name": "gpt2",
+      "algorithm": "Byte-Level BPE",
+      "vocab_size": 50257,
+      "num_sentences": 3642,
+      "total_tokens": 101801,
+      "mean_tokens": 27.9519,
+      "median_tokens": 25.0,
+      "std_tokens": 13.3095,
+      "min_tokens": 7,
+      "max_tokens": 124
+    },
+    "bert_wordpiece": {
+      "model_name": "bert-base-uncased",
+      "algorithm": "WordPiece",
+      "vocab_size": 30522,
+      "num_sentences": 3642,
+      "total_tokens": 100832,
+      "mean_tokens": 27.6859,
+      "median_tokens": 25.0,
+      "std_tokens": 13.1389,
+      "min_tokens": 7,
+      "max_tokens": 114
+    }
+  },
+  "domain_word_comparison": [
+    {
+      "word": "impervious",
+      "gpt2_bpe_tokens": [
+        "im",
+        "per",
+        "vious"
+      ],
+      "gpt2_bpe_count": 3,
+      "bert_wordpiece_tokens": [
+        "imp",
+        "##er",
+        "##vious"
+      ],
+      "bert_wordpiece_count": 3
+    },
+    {
+      "word": "chlorophyll",
+      "gpt2_bpe_tokens": [
+        "chlor",
+        "ophy",
+        "ll"
+      ],
+      "gpt2_bpe_count": 3,
+      "bert_wordpiece_tokens": [
+        "ch",
+        "##lor",
+        "##op",
+        "##hyl",
+        "##l"
+      ],
+      "bert_wordpiece_count": 5
+    },
+    {
+      "word": "multispectral",
+      "gpt2_bpe_tokens": [
+        "mult",
+        "is",
+        "pect",
+        "ral"
+      ],
+      "gpt2_bpe_count": 4,
+      "bert_wordpiece_tokens": [
+        "multi",
+        "##sp",
+        "##ect",
+        "##ral"
+      ],
+      "bert_wordpiece_count": 4
+    },
+    {
+      "word": "deforestation",
+      "gpt2_bpe_tokens": [
+        "de",
+        "forestation"
+      ],
+      "gpt2_bpe_count": 2,
+      "bert_wordpiece_tokens": [
+        "def",
+        "##orestation"
+      ],
+      "bert_wordpiece_count": 2
+    },
+    {
+      "word": "coniferous",
+      "gpt2_bpe_tokens": [
+        "con",
+        "ifer",
+        "ous"
+      ],
+      "gpt2_bpe_count": 3,
+      "bert_wordpiece_tokens": [
+        "con",
+        "##iferous"
+      ],
+      "bert_wordpiece_count": 2
+    },
+    {
+      "word": "topography",
+      "gpt2_bpe_tokens": [
+        "top",
+        "ography"
+      ],
+      "gpt2_bpe_count": 2,
+      "bert_wordpiece_tokens": [
+        "topography"
+      ],
+      "bert_wordpiece_count": 1
+    },
+    {
+      "word": "arable",
+      "gpt2_bpe_tokens": [
+        "ar",
+        "able"
+      ],
+      "gpt2_bpe_count": 2,
+      "bert_wordpiece_tokens": [
+        "arab",
+        "##le"
+      ],
+      "bert_wordpiece_count": 2
+    },
+    {
+      "word": "estuary",
+      "gpt2_bpe_tokens": [
+        "est",
+        "uary"
+      ],
+      "gpt2_bpe_count": 2,
+      "bert_wordpiece_tokens": [
+        "estuary"
+      ],
+      "bert_wordpiece_count": 1
+    },
+    {
+      "word": "suburban",
+      "gpt2_bpe_tokens": [
+        "sub",
+        "urban"
+      ],
+      "gpt2_bpe_count": 2,
+      "bert_wordpiece_tokens": [
+        "suburban"
+      ],
+      "bert_wordpiece_count": 1
+    },
+    {
+      "word": "cartography",
+      "gpt2_bpe_tokens": [
+        "cart",
+        "ography"
+      ],
+      "gpt2_bpe_count": 2,
+      "bert_wordpiece_tokens": [
+        "cart",
+        "##ography"
+      ],
+      "bert_wordpiece_count": 2
+    }
+  ]
+}
