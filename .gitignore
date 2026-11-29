@@ -31,9 +31,10 @@ models/*
 *.tar.gz
 *.npz
 
-# TensorBoard / logs
+# TensorBoard / logs & large image dumps
 runs/
 outputs/tb_logs/
+outputs/sd_grid/
 *.tfevents*
 
 # OS

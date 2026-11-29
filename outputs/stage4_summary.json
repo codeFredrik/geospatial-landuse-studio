@@ -1,0 +1,370 @@
+{
+  "student_name": "Fredrik Roshan B",
+  "register_no": "2548312",
+  "seed": 8312,
+  "diffusion_t": 500,
+  "noise_schedule": "cosine",
+  "forward_diffusion": {
+    "timesteps": 500,
+    "schedule": "cosine",
+    "s": 0.008,
+    "probe_steps": {
+      "0": 1.0,
+      "50": 0.972093,
+      "125": 0.847012,
+      "250": 0.493844,
+      "375": 0.144272,
+      "499": 1e-05
+    },
+    "max_beta": 0.999
+  },
+  "stable_diffusion": {
+    "model_id": "runwayml/stable-diffusion-v1-5",
+    "num_images": 20,
+    "grid_settings": [
+      {
+        "guidance_scale": 3.0,
+        "steps": 25
+      },
+      {
+        "guidance_scale": 3.0,
+        "steps": 50
+      },
+      {
+        "guidance_scale": 7.5,
+        "steps": 25
+      },
+      {
+        "guidance_scale": 7.5,
+        "steps": 50
+      }
+    ]
+  },
+  "cnn_real_eval": {
+    "test_accuracy": 0.8467,
+    "per_class_accuracy": {
+      "AnnualCrop": 0.88,
+      "Forest": 0.98,
+      "Highway": 0.68,
+      "Industrial": 0.92,
+      "Residential": 1.0,
+      "River": 0.62
+    },
+    "confusion_matrix": [
+      [
+        44,
+        2,
+        1,
+        0,
+        0,
+        3
+      ],
+      [
+        1,
+        49,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        5,
+        0,
+        34,
+        2,
+        6,
+        3
+      ],
+      [
+        0,
+        0,
+        1,
+        46,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        50,
+        0
+      ],
+      [
+        7,
+        0,
+        10,
+        0,
+        2,
+        31
+      ]
+    ],
+    "mean_test_confidence": 0.9052
+  },
+  "dcgan_eval": {
+    "num_images": 60,
+    "mean_top1_confidence": 0.8255,
+    "class_diversity_entropy": 0.8849,
+    "predicted_class_distribution": {
+      "AnnualCrop": 6,
+      "Forest": 6,
+      "Highway": 11,
+      "Industrial": 8,
+      "Residential": 25,
+      "River": 4
+    }
+  },
+  "vae_eval": {
+    "num_images": 60,
+    "mean_top1_confidence": 0.9604,
+    "class_diversity_entropy": 0.3138,
+    "predicted_class_distribution": {
+      "AnnualCrop": 45,
+      "Forest": 15,
+      "Highway": 0,
+      "Industrial": 0,
+      "Residential": 0,
+      "River": 0
+    }
+  },
+  "sd_eval": {
+    "num_images": 20,
+    "mean_top1_confidence": 0.7689,
+    "class_diversity_entropy": 0.5747,
+    "predicted_class_distribution": {
+      "AnnualCrop": 10,
+      "Forest": 0,
+      "Highway": 6,
+      "Industrial": 4,
+      "Residential": 0,
+      "River": 0
+    },
+    "target_class_accuracy": 0.6,
+    "by_setting": {
+      "GS=3.0_steps=25": {
+        "accuracy": 0.6,
+        "matches": 3,
+        "total": 5,
+        "mean_confidence": 0.7237
+      },
+      "GS=3.0_steps=50": {
+        "accuracy": 0.6,
+        "matches": 3,
+        "total": 5,
+        "mean_confidence": 0.7879
+      },
+      "GS=7.5_steps=25": {
+        "accuracy": 0.6,
+        "matches": 3,
+        "total": 5,
+        "mean_confidence": 0.7448
+      },
+      "GS=7.5_steps=50": {
+        "accuracy": 0.6,
+        "matches": 3,
+        "total": 5,
+        "mean_confidence": 0.8192
+      }
+    },
+    "per_image": [
+      {
+        "target_class": "AnnualCrop",
+        "predicted_class": "AnnualCrop",
+        "confidence": 0.7519,
+        "match": true,
+        "guidance_scale": 3.0,
+        "num_inference_steps": 25
+      },
+      {
+        "target_class": "AnnualCrop",
+        "predicted_class": "AnnualCrop",
+        "confidence": 0.6901,
+        "match": true,
+        "guidance_scale": 3.0,
+        "num_inference_steps": 50
+      },
+      {
+        "target_class": "AnnualCrop",
+        "predicted_class": "AnnualCrop",
+        "confidence": 0.9503,
+        "match": true,
+        "guidance_scale": 7.5,
+        "num_inference_steps": 25
+      },
+      {
+        "target_class": "AnnualCrop",
+        "predicted_class": "AnnualCrop",
+        "confidence": 0.9532,
+        "match": true,
+        "guidance_scale": 7.5,
+        "num_inference_steps": 50
+      },
+      {
+        "target_class": "Forest",
+        "predicted_class": "AnnualCrop",
+        "confidence": 0.6168,
+        "match": false,
+        "guidance_scale": 3.0,
+        "num_inference_steps": 25
+      },
+      {
+        "target_class": "Forest",
+        "predicted_class": "AnnualCrop",
+        "confidence": 0.8144,
+        "match": false,
+        "guidance_scale": 3.0,
+        "num_inference_steps": 50
+      },
+      {
+        "target_class": "Forest",
+        "predicted_class": "AnnualCrop",
+        "confidence": 0.7214,
+        "match": false,
+        "guidance_scale": 7.5,
+        "num_inference_steps": 25
+      },
+      {
+        "target_class": "Forest",
+        "predicted_class": "AnnualCrop",
+        "confidence": 0.8149,
+        "match": false,
+        "guidance_scale": 7.5,
+        "num_inference_steps": 50
+      },
+      {
+        "target_class": "Highway",
+        "predicted_class": "Highway",
+        "confidence": 0.9851,
+        "match": true,
+        "guidance_scale": 3.0,
+        "num_inference_steps": 25
+      },
+      {
+        "target_class": "Highway",
+        "predicted_class": "Highway",
+        "confidence": 0.9773,
+        "match": true,
+        "guidance_scale": 3.0,
+        "num_inference_steps": 50
+      },
+      {
+        "target_class": "Highway",
+        "predicted_class": "Highway",
+        "confidence": 0.5781,
+        "match": true,
+        "guidance_scale": 7.5,
+        "num_inference_steps": 25
+      },
+      {
+        "target_class": "Highway",
+        "predicted_class": "Highway",
+        "confidence": 0.6328,
+        "match": true,
+        "guidance_scale": 7.5,
+        "num_inference_steps": 50
+      },
+      {
+        "target_class": "Industrial",
+        "predicted_class": "Industrial",
+        "confidence": 0.6184,
+        "match": true,
+        "guidance_scale": 3.0,
+        "num_inference_steps": 25
+      },
+      {
+        "target_class": "Industrial",
+        "predicted_class": "Industrial",
+        "confidence": 0.8407,
+        "match": true,
+        "guidance_scale": 3.0,
+        "num_inference_steps": 50
+      },
+      {
+        "target_class": "Industrial",
+        "predicted_class": "Industrial",
+        "confidence": 0.9973,
+        "match": true,
+        "guidance_scale": 7.5,
+        "num_inference_steps": 25
+      },
+      {
+        "target_class": "Industrial",
+        "predicted_class": "Industrial",
+        "confidence": 0.9982,
+        "match": true,
+        "guidance_scale": 7.5,
+        "num_inference_steps": 50
+      },
+      {
+        "target_class": "River",
+        "predicted_class": "Highway",
+        "confidence": 0.6464,
+        "match": false,
+        "guidance_scale": 3.0,
+        "num_inference_steps": 25
+      },
+      {
+        "target_class": "River",
+        "predicted_class": "AnnualCrop",
+        "confidence": 0.6169,
+        "match": false,
+        "guidance_scale": 3.0,
+        "num_inference_steps": 50
+      },
+      {
+        "target_class": "River",
+        "predicted_class": "Highway",
+        "confidence": 0.4768,
+        "match": false,
+        "guidance_scale": 7.5,
+        "num_inference_steps": 25
+      },
+      {
+        "target_class": "River",
+        "predicted_class": "AnnualCrop",
+        "confidence": 0.6967,
+        "match": false,
+        "guidance_scale": 7.5,
+        "num_inference_steps": 50
+      }
+    ]
+  },
+  "copying_check_50": {
+    "num_generated_checked": 50,
+    "train_pool_size": 800,
+    "exact_copies_found": 0,
+    "min_l2": 0.6861,
+    "mean_l2": 4.3213,
+    "max_l2": 12.0512,
+    "min_cosine_sim": 0.9001,
+    "mean_cosine_sim": 0.983,
+    "max_cosine_sim": 0.9988,
+    "by_source": {
+      "DCGAN": {
+        "count": 20,
+        "min_l2": 0.9366,
+        "mean_l2": 5.005,
+        "max_l2": 9.8423,
+        "mean_cosine_sim": 0.9778,
+        "max_cosine_sim": 0.9979
+      },
+      "Beta-VAE": {
+        "count": 20,
+        "min_l2": 0.6861,
+        "mean_l2": 2.5178,
+        "max_l2": 4.9002,
+        "mean_cosine_sim": 0.9963,
+        "max_cosine_sim": 0.9988
+      },
+      "StableDiff": {
+        "count": 10,
+        "min_l2": 4.0345,
+        "mean_l2": 6.5609,
+        "max_l2": 12.0512,
+        "mean_cosine_sim": 0.9672,
+        "max_cosine_sim": 0.9875
+      }
+    }
+  }
+}
