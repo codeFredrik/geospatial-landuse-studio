@@ -1,0 +1,86 @@
+{
+  "student_name": "Fredrik Roshan B",
+  "register_no": "2548312",
+  "seed": 8312,
+  "img_res": 32,
+  "n_train_images": 800,
+  "n_test_images": 300,
+  "class_distribution": {
+    "AnnualCrop": {
+      "train": 133,
+      "test": 50
+    },
+    "Forest": {
+      "train": 133,
+      "test": 50
+    },
+    "Highway": {
+      "train": 133,
+      "test": 50
+    },
+    "Industrial": {
+      "train": 134,
+      "test": 50
+    },
+    "Residential": {
+      "train": 134,
+      "test": 50
+    },
+    "River": {
+      "train": 133,
+      "test": 50
+    }
+  },
+  "gan_experiments": {
+    "fcgan": {
+      "epochs": 30,
+      "final_d_loss": 1.4255,
+      "final_g_loss": 1.0769,
+      "diversity": {
+        "num_samples": 64,
+        "mean_pairwise_l2": 9.7241,
+        "min_pairwise_l2": 1.9273,
+        "mean_pixel_std": 0.1335,
+        "channel_mean_r": 0.3706,
+        "channel_mean_g": 0.3903,
+        "channel_mean_b": 0.4181
+      }
+    },
+    "dcgan": {
+      "epochs": 120,
+      "final_d_loss": 0.8619,
+      "final_g_loss": 2.2458,
+      "min_g_loss": 1.9421,
+      "diversity": {
+        "num_samples": 64,
+        "mean_pairwise_l2": 9.63,
+        "min_pairwise_l2": 1.3592,
+        "mean_pixel_std": 0.1312,
+        "channel_mean_r": 0.3229,
+        "channel_mean_g": 0.3686,
+        "channel_mean_b": 0.4058
+      }
+    }
+  },
+  "beta_vae": {
+    "epochs": 80,
+    "beta": 2.0,
+    "latent_dim": 32,
+    "final_total_loss": 1944.3634,
+    "final_recon_loss": 1936.1038,
+    "final_kl_loss": 4.1299,
+    "final_val_total_loss": 1938.6881,
+    "test_pixel_mse": 0.008091,
+    "pca_2d_explained_variance": 0.7224,
+    "prior_diversity": {
+      "num_samples": 64,
+      "mean_pairwise_l2": 8.1674,
+      "min_pairwise_l2": 0.511,
+      "mean_pixel_std": 0.1159,
+      "channel_mean_r": 0.4317,
+      "channel_mean_g": 0.436,
+      "channel_mean_b": 0.4599
+    },
+    "twist2_gif_frames": 24
+  }
+}

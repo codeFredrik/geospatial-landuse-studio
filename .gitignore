@@ -29,6 +29,7 @@ models/*
 *.keras
 *.zip
 *.tar.gz
+*.npz
 
 # TensorBoard / logs
 runs/
