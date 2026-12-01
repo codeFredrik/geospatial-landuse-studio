@@ -20,6 +20,11 @@ __pycache__/
 # Model checkpoints & large binary artifacts
 models/*
 !models/.gitkeep
+!models/README.md
+models/*.keras
+models/*.joblib
+models/gpt2_geospatial/
+models/gpt2_geospatial_runs/
 *.pt
 *.pth
 *.bin
@@ -27,6 +32,7 @@ models/*
 *.ckpt
 *.h5
 *.keras
+*.joblib
 *.zip
 *.tar.gz
 *.npz
