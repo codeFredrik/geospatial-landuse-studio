@@ -11,12 +11,15 @@ from pathlib import Path
 if __package__ in (None, ""):
     sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
+import matplotlib
 from PIL import Image as PILImage
 from reportlab.lib import colors
 from reportlab.lib.enums import TA_CENTER, TA_JUSTIFY, TA_LEFT
 from reportlab.lib.pagesizes import A4
 from reportlab.lib.styles import ParagraphStyle, getSampleStyleSheet
 from reportlab.lib.units import cm, mm
+from reportlab.pdfbase import pdfmetrics
+from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.pdfgen import canvas
 from reportlab.platypus import (
     Image,
@@ -53,7 +56,20 @@ BG_LIGHT = colors.HexColor("#F1F5F9")
 BG_ACCENT = colors.HexColor("#E6F4F1")
 BORDER = colors.HexColor("#CBD5E1")
 
+GITHUB_URL = "https://github.com/codeFredrik/geospatial-landuse-studio"
 HEADER_TEXT = f"{STUDENT_NAME} | Reg No: {REGISTER_NO} | 5MDS A | MDS510A-5"
+
+_TTF_DIR = Path(matplotlib.get_data_path()) / "fonts" / "ttf"
+pdfmetrics.registerFont(TTFont("DejaVu", str(_TTF_DIR / "DejaVuSans.ttf")))
+pdfmetrics.registerFont(TTFont("DejaVu-Bold", str(_TTF_DIR / "DejaVuSans-Bold.ttf")))
+pdfmetrics.registerFont(TTFont("DejaVu-Oblique", str(_TTF_DIR / "DejaVuSans-Oblique.ttf")))
+pdfmetrics.registerFont(TTFont("DejaVuMono", str(_TTF_DIR / "DejaVuSansMono.ttf")))
+pdfmetrics.registerFontFamily(
+    "DejaVu",
+    normal="DejaVu",
+    bold="DejaVu-Bold",
+    italic="DejaVu-Oblique",
+)
 
 
 class NumberedCanvas(canvas.Canvas):
@@ -161,17 +177,19 @@ def _styled_table(
     col_widths: list[float] | None = None,
     font_size: float = 8.2,
     header_bg: colors.Color = NAVY,
+    font_name: str = "Helvetica",
 ) -> Table:
+    bold_font = f"{font_name}-Bold"
     tbl = Table(rows, colWidths=col_widths, repeatRows=1)
     tbl.setStyle(
         TableStyle(
             [
                 ("BACKGROUND", (0, 0), (-1, 0), header_bg),
                 ("TEXTCOLOR", (0, 0), (-1, 0), colors.white),
-                ("FONTNAME", (0, 0), (-1, 0), "Helvetica-Bold"),
+                ("FONTNAME", (0, 0), (-1, 0), bold_font),
                 ("FONTSIZE", (0, 0), (-1, -1), font_size),
                 ("LEADING", (0, 0), (-1, -1), font_size + 2.5),
-                ("FONTNAME", (0, 1), (-1, -1), "Helvetica"),
+                ("FONTNAME", (0, 1), (-1, -1), font_name),
                 ("TEXTCOLOR", (0, 1), (-1, -1), SLATE),
                 ("ROWBACKGROUNDS", (0, 1), (-1, -1), [colors.white, BG_LIGHT]),
                 ("GRID", (0, 0), (-1, -1), 0.45, BORDER),
@@ -276,8 +294,9 @@ def build_report(out_pdf: Path = PROJECT_ROOT / f"ESE_{REGISTER_NO}_Geospatial_R
                 Paragraph(
                     f"<font size=8.5 color='#B2DFDB'><b>{HEADER_TEXT}</b></font><br/>"
                     "<font size=16 color='#FFFFFF'><b>Land-Use Description and Satellite Image Generation Assistant</b></font><br/>"
-                    "<font size=9.5 color='#E2E8F0'>Applied Generative AI End-Semester Project — Geospatial &amp; Earth-Observation Domain</font>",
-                    ParagraphStyle("Banner", fontName="Helvetica", leading=18, textColor=colors.white),
+                    "<font size=9.2 color='#E2E8F0'>Applied Generative AI End-Semester Project — Geospatial &amp; Earth-Observation Domain</font><br/>"
+                    f"<font size=8.2 color='#99F6E4'>GitHub Repository: <link href='{GITHUB_URL}'><u>{GITHUB_URL}</u></link></font>",
+                    ParagraphStyle("Banner", fontName="Helvetica", leading=17, textColor=colors.white),
                 )
             ]
         ],
@@ -934,7 +953,7 @@ def build_report(out_pdf: Path = PROJECT_ROOT / f"ESE_{REGISTER_NO}_Geospatial_R
         )
     )
 
-    story.append(Paragraph("7. References", h1_style))
+    story.append(Paragraph("7. References &amp; Repository Artifacts", h1_style))
     refs = [
         "[1] Vaswani, A., et al. (2017). Attention Is All You Need. <i>NeurIPS</i>.",
         "[2] Radford, A., et al. (2019). Language Models are Unsupervised Multitask Learners (GPT-2). <i>OpenAI</i>.",
@@ -944,6 +963,7 @@ def build_report(out_pdf: Path = PROJECT_ROOT / f"ESE_{REGISTER_NO}_Geospatial_R
         "[6] Nichol, A., &amp; Dhariwal, P. (2021). Improved Denoising Diffusion Probabilistic Models. <i>ICML</i>.",
         "[7] Rombach, R., et al. (2022). High-Resolution Image Synthesis with Latent Diffusion Models. <i>CVPR</i>.",
         "[8] Helber, P., et al. (2019). EuroSAT: A Novel Dataset and Deep Learning Benchmark for Land Use and Land Cover Classification. <i>IEEE JSTARS</i>.",
+        f"[9] Project Source Code, Master Notebook, Model Card &amp; Artifacts: <link href='{GITHUB_URL}' color='#065A60'><u>{GITHUB_URL}</u></link>",
     ]
     ref_style = ParagraphStyle(
         "RefStyle",
@@ -960,55 +980,141 @@ def build_report(out_pdf: Path = PROJECT_ROOT / f"ESE_{REGISTER_NO}_Geospatial_R
     story.append(PageBreak())
 
     # ------------------------------------------------------------------
-    # PAGE 9: Appendix — Handwritten Mathematical Working Placeholder
+    # PAGE 9: Appendix — Worked Mathematical Derivation (Beta-VAE)
     # ------------------------------------------------------------------
-    story.append(Paragraph("Appendix: Handwritten Mathematical Working (Attach Scanned Sheet)", h1_style))
+    math_body = ParagraphStyle(
+        "MathBody",
+        parent=body_style,
+        fontName="DejaVu",
+        fontSize=8.8,
+        leading=12.6,
+        spaceAfter=4,
+    )
+    math_eq = ParagraphStyle(
+        "MathEq",
+        parent=body_style,
+        fontName="DejaVuMono",
+        fontSize=8.6,
+        leading=12.5,
+        alignment=TA_LEFT,
+        textColor=NAVY,
+        spaceAfter=0,
+    )
+
+    def _eq_box(expr_html: str) -> Table:
+        box = Table([[Paragraph(expr_html, math_eq)]], colWidths=[usable_w])
+        box.setStyle(
+            TableStyle(
+                [
+                    ("BACKGROUND", (0, 0), (-1, -1), BG_ACCENT),
+                    ("BOX", (0, 0), (-1, -1), 0.7, TEAL),
+                    ("LEFTPADDING", (0, 0), (-1, -1), 10),
+                    ("RIGHTPADDING", (0, 0), (-1, -1), 10),
+                    ("TOPPADDING", (0, 0), (-1, -1), 6),
+                    ("BOTTOMPADDING", (0, 0), (-1, -1), 6),
+                ]
+            )
+        )
+        return box
+
+    story.append(
+        Paragraph(
+            "Appendix: Worked Mathematical Derivation — \u03b2-VAE Reparameterization &amp; KL Divergence",
+            ParagraphStyle(
+                "AppH1",
+                parent=h1_style,
+                fontName="DejaVu-Bold",
+                fontSize=12.0,
+            ),
+        )
+    )
     story.append(
         Paragraph(
             f"<b>Student:</b> {STUDENT_NAME} &nbsp;|&nbsp; <b>Register No:</b> {REGISTER_NO} &nbsp;|&nbsp; "
-            f"<b>Class:</b> 5MDS A &nbsp;|&nbsp; <b>Course:</b> MDS510A-5 &nbsp;|&nbsp; <b>Locked Seed:</b> {SEED}",
-            body_style,
+            f"<b>Locked Parameters:</b> SEED={SEED}, \u03b2 = {VAE_BETA:.1f}, latent_dim = 32 (2-D slice illustrated)",
+            math_body,
         )
     )
-    story.append(Spacer(1, 10))
-    placeholder_box = Table(
+
+    story.append(Paragraph("Step 1: Encoder Outputs (\u03bc, log \u03c3\u00b2) &amp; Standard Deviation \u03c3", ParagraphStyle("AppH2_1", parent=h2_style, fontName="DejaVu-Bold")))
+    story.append(
+        Paragraph(
+            "Given an encoded EuroSAT <i>Forest</i> tile, consider a 2-dimensional slice of the convolutional encoder outputs "
+            "\u03bc = [1.20, \u22120.80]\u1d40 and log \u03c3\u00b2 = [0.0000, \u22121.3863]\u1d40. Each latent standard deviation is computed as "
+            "\u03c3\u2c7c = exp(0.5 \u00b7 log \u03c3\u2c7c\u00b2):",
+            math_body,
+        )
+    )
+    s1_tbl = _styled_table(
         [
-            [
-                Paragraph(
-                    "<font size=12 color='#12263A'><b>[ INSERT SCANNED HANDWRITTEN DERIVATION PAGE HERE ]</b></font><br/><br/>"
-                    "<font size=9.5 color='#334155'>"
-                    "Replace this placeholder page with your neatly hand-written, scanned mathematical working "
-                    "prepared from <i>HANDWRITTEN_WORKING_GUIDE.md</i>:<br/><br/>"
-                    "&bull; <b>Option A:</b> 3x3 Scaled Dot-Product Self-Attention softmax(QK^T / sqrt(d_k))V on "
-                    "tokens [\"satellite\", \"forest\", \"canopy\"] (d_k = 4).<br/>"
-                    "&bull; <b>Option B:</b> Convolutional Beta-VAE Reparameterization Trick z = mu + sigma * eps and "
-                    "analytical KL Divergence weighted by beta = 2.0."
-                    "</font>",
-                    ParagraphStyle(
-                        "Placeholder",
-                        fontName="Helvetica",
-                        leading=14,
-                        alignment=TA_LEFT,
-                        textColor=SLATE,
-                    ),
-                )
-            ]
+            ["Dimension j", "Mean \u03bc_j", "log \u03c3_j\u00b2", "Std \u03c3_j = exp(0.5 \u00b7 log \u03c3_j\u00b2)", "Variance \u03c3_j\u00b2 = exp(log \u03c3_j\u00b2)"],
+            ["j = 1", "1.2000", "0.0000", "exp(0.00000) = 1.0000", "1.0000"],
+            ["j = 2", "-0.8000", "-1.3863", "exp(-0.69315) = 0.5000", "0.2500"],
         ],
-        colWidths=[usable_w],
-        rowHeights=[18.5 * cm],
+        col_widths=[2.4 * cm, 2.4 * cm, 2.6 * cm, 5.4 * cm, 5.0 * cm],
+        font_size=7.9,
+        header_bg=TEAL,
+        font_name="DejaVu",
     )
-    placeholder_box.setStyle(
-        TableStyle(
-            [
-                ("BACKGROUND", (0, 0), (-1, -1), BG_LIGHT),
-                ("BOX", (0, 0), (-1, -1), 1.2, TEAL),
-                ("VALIGN", (0, 0), (-1, -1), "MIDDLE"),
-                ("LEFTPADDING", (0, 0), (-1, -1), 22),
-                ("RIGHTPADDING", (0, 0), (-1, -1), 22),
-            ]
+    story.append(s1_tbl)
+    story.append(Spacer(1, 5))
+
+    story.append(Paragraph("Step 2: Reparameterization Trick (z = \u03bc + \u03c3 \u2299 \u03b5)", ParagraphStyle("AppH2_2", parent=h2_style, fontName="DejaVu-Bold")))
+    story.append(
+        Paragraph(
+            "To enable backpropagation through stochastic sampling in <i>Sampling.call()</i>, draw \u03b5 ~ N(0, I\u2082) "
+            "with \u03b5 = [0.50, \u22121.00]\u1d40 and compute the differentiable latent vector z:",
+            math_body,
         )
     )
-    story.append(placeholder_box)
+    story.append(
+        _eq_box(
+            "z\u2081 = \u03bc\u2081 + \u03c3\u2081 \u00b7 \u03b5\u2081 =  1.20 + (1.0000)( 0.50) =  1.7000<br/>"
+            "z\u2082 = \u03bc\u2082 + \u03c3\u2082 \u00b7 \u03b5\u2082 = -0.80 + (0.5000)(-1.00) = -1.3000   \u21d2   z = [1.7000, -1.3000]\u1d40<br/>"
+            "Gradients: \u2202z/\u2202\u03bc = 1,  \u2202z/\u2202\u03c3 = \u03b5  (unblocked gradient flow to encoder)"
+        )
+    )
+    story.append(Spacer(1, 5))
+
+    story.append(Paragraph("Step 3: Analytical KL Divergence D_KL(q(z|x) \u2225 N(0, I))", ParagraphStyle("AppH2_3", parent=h2_style, fontName="DejaVu-Bold")))
+    story.append(
+        Paragraph(
+            "Using the closed-form Gaussian KL formula implemented in <i>BetaVAE._compute_losses()</i>, "
+            "D_KL = \u22120.5 \u00b7 \u2211 (1 + log \u03c3_j\u00b2 \u2212 \u03bc_j\u00b2 \u2212 \u03c3_j\u00b2):",
+            math_body,
+        )
+    )
+    kl_tbl = _styled_table(
+        [
+            ["Dimension j", "\u03bc_j\u00b2", "\u03c3_j\u00b2", "1 + log \u03c3_j\u00b2 - \u03bc_j\u00b2 - \u03c3_j\u00b2", "Contribution -0.5 \u00b7 term"],
+            ["j = 1", "1.4400", "1.0000", "1 + 0.0000 - 1.4400 - 1.0000 = -1.4400", "0.72000 nats"],
+            ["j = 2", "0.6400", "0.2500", "1 - 1.3863 - 0.6400 - 0.2500 = -1.2763", "0.63815 nats"],
+            ["Total (Sum)", "-", "-", "-1.4400 + (-1.2763) = -2.7163", "D_KL = 1.35815 nats"],
+        ],
+        col_widths=[2.4 * cm, 1.8 * cm, 1.8 * cm, 7.6 * cm, 4.2 * cm],
+        font_size=7.8,
+        header_bg=TEAL,
+        font_name="DejaVu",
+    )
+    story.append(kl_tbl)
+    story.append(Spacer(1, 5))
+
+    story.append(Paragraph("Step 4: Weighted \u03b2-VAE Objective (\u03b2 = 2.0) &amp; Observed Epoch-80 Alignment", ParagraphStyle("AppH2_4", parent=h2_style, fontName="DejaVu-Bold")))
+    story.append(
+        _eq_box(
+            "L_total = L_recon + \u03b2 \u00b7 D_KL  (with pixel-summed BCE L_recon = 1936.10, \u03b2 = 2.0)<br/>"
+            "2-D Worked Example : L_total = 1936.10 + 2.0 \u00d7 1.35815 = 1936.10 + 2.7163 = 1938.8163<br/>"
+            "Stage 3 Epoch-80   : L_recon = 1936.10, KL = 4.13 nats (32-D) \u21d2 L_total = 1936.10 + 2.0(4.13) = 1944.36"
+        )
+    )
+    story.append(Spacer(1, 4))
+    story.append(
+        Paragraph(
+            "Because \u03b2 = 2.0 > 1 applies twice the standard ELBO KL penalty, latent coordinates remain tightly regularized near "
+            "N(0, I), enabling smooth 24-frame cosine-eased interpolation (Personal Twist #2) between Forest and Residential manifolds.",
+            math_body,
+        )
+    )
 
     doc.build(story, canvasmaker=NumberedCanvas)
     print(f"[OK] Generated report -> {out_pdf}")

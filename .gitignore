@@ -34,6 +34,7 @@ models/gpt2_geospatial_runs/
 *.keras
 *.joblib
 *.zip
+ESE_2548312_Geospatial_Submission.zip
 *.tar.gz
 *.npz
 
